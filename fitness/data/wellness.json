@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T07:00:36",
+ "generatedAt": "2026-11-29T09:00:41",
  "range": {
   "start": "2026-06-16",
   "end": "2026-11-29",
@@ -4485,20 +4485,29 @@
   },
   {
    "acuteLoad": 27,
-   "bbCharged": 32,
+   "bbCharged": 62,
    "bbDrained": 0,
-   "bbMax": 65,
+   "bbMax": 95,
    "bbMin": 33,
    "date": "2026-11-29",
+   "hrvHigh": 89,
+   "hrvLow": 60,
+   "hrvNight": 64,
+   "hrvStatus": "BALANCED",
+   "hrvUpper": 72,
+   "hrvWeekly": 60,
    "rAcwrFactor": 100,
-   "rHrvFactor": 71,
-   "rSleepFactor": 0,
+   "rHrvFactor": 78,
+   "rSleepFactor": 80,
    "rSleepHistFactor": 70,
-   "rStressFactor": 22,
-   "readinessFeedback": "UNKNOWN",
-   "readinessLevel": "MODERATE",
-   "readinessScore": 64,
-   "recoveryH": 0
+   "rStressFactor": 30,
+   "readinessFeedback": "WELL_RECOVERED",
+   "readinessLevel": "HIGH",
+   "readinessScore": 81,
+   "recoveryH": 1,
+   "respHigh": 20.0,
+   "respLow": 9.0,
+   "respSleep": 16.0
   }
  ],
  "latest": {
