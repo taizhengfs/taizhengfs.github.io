@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T17:00:41",
+ "generatedAt": "2026-11-29T22:00:35",
  "range": {
   "start": "2026-06-16",
   "end": "2026-11-29",
@@ -4486,9 +4486,9 @@
   {
    "acuteLoad": 245,
    "bbCharged": 62,
-   "bbDrained": 60,
+   "bbDrained": 79,
    "bbMax": 95,
-   "bbMin": 33,
+   "bbMin": 16,
    "date": "2026-11-29",
    "hrvHigh": 89,
    "hrvLow": 60,
@@ -4507,7 +4507,7 @@
    "recoveryH": 3074,
    "respAwake": 15.0,
    "respHigh": 23.0,
-   "respLow": 9.0,
+   "respLow": 7.0,
    "respSleep": 16.0
   }
  ],
