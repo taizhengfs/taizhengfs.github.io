@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-11-29T22:00:35",
+ "generatedAt": "2026-11-30T08:04:29",
  "range": {
   "start": "2026-06-16",
-  "end": "2026-11-29",
-  "days": 167
+  "end": "2026-11-30",
+  "days": 168
  },
  "daily": [
   {
@@ -4485,10 +4485,10 @@
   },
   {
    "acuteLoad": 245,
-   "bbCharged": 62,
-   "bbDrained": 79,
+   "bbCharged": 81,
+   "bbDrained": 81,
    "bbMax": 95,
-   "bbMin": 16,
+   "bbMin": 15,
    "date": "2026-11-29",
    "hrvHigh": 89,
    "hrvLow": 60,
@@ -4501,13 +4501,40 @@
    "rSleepFactor": 80,
    "rSleepHistFactor": 70,
    "rStressFactor": 30,
-   "readinessFeedback": "LET_YOUR_BODY_RECOVER",
-   "readinessLevel": "POOR",
-   "readinessScore": 16,
-   "recoveryH": 3074,
+   "readinessFeedback": "HIGH_RECOVERY_NEEDS",
+   "readinessLevel": "LOW",
+   "readinessScore": 25,
+   "recoveryH": 2709,
    "respAwake": 15.0,
    "respHigh": 23.0,
    "respLow": 7.0,
+   "respSleep": 16.0
+  },
+  {
+   "acuteLoad": 214,
+   "bbCharged": 60,
+   "bbDrained": 7,
+   "bbMax": 93,
+   "bbMin": 33,
+   "date": "2026-11-30",
+   "hrvHigh": 101,
+   "hrvLow": 59,
+   "hrvNight": 67,
+   "hrvStatus": "BALANCED",
+   "hrvUpper": 72,
+   "hrvWeekly": 61,
+   "rAcwrFactor": 92,
+   "rHrvFactor": 90,
+   "rSleepFactor": 67,
+   "rSleepHistFactor": 76,
+   "rStressFactor": 34,
+   "readinessFeedback": "HIGH_RECOVERY_NEEDS",
+   "readinessLevel": "LOW",
+   "readinessScore": 37,
+   "recoveryH": 2229,
+   "respAwake": 14.0,
+   "respHigh": 20.0,
+   "respLow": 8.0,
    "respSleep": 16.0
   }
  ],
@@ -4524,17 +4551,17 @@
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5827,
+  "enduranceScore": 5824,
   "enduranceClass": 3,
   "enduranceNext": 5800,
   "hillScore": 31,
   "hillClass": 2,
   "race": {
-   "date": "2026-11-29",
-   "5k": 1377,
-   "10k": 2980,
-   "half": 6767,
-   "full": 15409
+   "date": "2026-11-30",
+   "5k": 1378,
+   "10k": 2982,
+   "half": 6772,
+   "full": 15417
   }
  }
 }
