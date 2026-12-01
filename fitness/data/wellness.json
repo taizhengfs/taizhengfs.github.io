@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:00:34",
+ "generatedAt": "2026-12-01T14:30:34",
  "range": {
   "start": "2026-06-16",
   "end": "2026-12-01",
@@ -4540,7 +4540,7 @@
   {
    "acuteLoad": 183,
    "bbCharged": 68,
-   "bbDrained": 22,
+   "bbDrained": 45,
    "bbMax": 80,
    "bbMin": 15,
    "date": "2026-12-01",
@@ -4555,12 +4555,12 @@
    "rSleepFactor": 38,
    "rSleepHistFactor": 70,
    "rStressFactor": 27,
-   "readinessFeedback": "TIME_TO_RECHARGE",
-   "readinessLevel": "POOR",
-   "readinessScore": 23,
-   "recoveryH": 1365,
-   "respAwake": 13.0,
-   "respHigh": 21.0,
+   "readinessFeedback": "FIND_TIME_TO_RELAX",
+   "readinessLevel": "LOW",
+   "readinessScore": 25,
+   "recoveryH": 1178,
+   "respAwake": 16.0,
+   "respHigh": 23.0,
    "respLow": 7.0,
    "respSleep": 16.0
   }
