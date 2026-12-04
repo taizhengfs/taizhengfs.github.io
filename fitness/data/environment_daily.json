@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:00:05",
+  "generatedAt": "2026-12-04T14:30:05",
   "source": "本地 BLE 直采 LYWSD03MMC（书房「温度计」，mac a4:c1:38:78:21:bd）",
   "room": "study",
   "roomLabel": "书房",
@@ -19,7 +19,7 @@
     "minNightsForCorr": 10
   },
   "coverage": {
-    "rawSamples": 12118,
+    "rawSamples": 12159,
     "rawSpan": [
       "2026-10-13",
       "2026-12-04"
@@ -31,10 +31,10 @@
     ]
   },
   "latest": {
-    "ts": "2026-12-04T10:58:59",
-    "temp": 19.2,
-    "humidity": 79.0,
-    "batteryV": 2.921
+    "ts": "2026-12-04T14:27:25",
+    "temp": 19.8,
+    "humidity": 81.0,
+    "batteryV": 2.926
   },
   "today": {
     "date": "2026-12-04",
@@ -865,5 +865,5 @@
       "need": 0
     }
   },
-  "signature": "2978636827ef691b43c8da792d00d57e"
+  "signature": "015d8798c383251ee92947e43a67297c"
 }
