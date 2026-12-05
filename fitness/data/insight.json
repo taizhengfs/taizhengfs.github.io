@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-05T17:00:11",
+ "generatedAt": "2026-12-05T21:37:23",
  "asOf": "2026-12-05",
  "today": {
   "date": "2026-12-05",
   "rhr": 52,
   "rhr7": 50.1,
   "rhr30": 50.0,
-  "steps": 988,
-  "steps7": 6925.0,
-  "steps30": 6468.0,
+  "steps": 20349,
+  "steps7": 9691.0,
+  "steps30": 7113.0,
   "sleepH": 5.52,
   "sleepScore": 69,
   "deepH": 0.98,
@@ -50,8 +50,8 @@
    "sleepAvg": 6.71,
    "scoreAvg": 76.6,
    "rhrAvg": 50.1,
-   "stepsAvg": 6925.0,
-   "activeDays": 6
+   "stepsAvg": 9691.0,
+   "activeDays": 7
   },
   "prev": {
    "sleepAvg": 6.23,
@@ -63,10 +63,21 @@
   "delta": {
    "sleepAvg": 0.48,
    "rhrAvg": -0.8,
-   "stepsAvg": -884.0,
+   "stepsAvg": 1882.0,
    "scoreAvg": 7.6
   },
   "workouts": [
+   {
+    "id": "669533273",
+    "date": "2026-12-05",
+    "sportCn": "越野跑",
+    "name": "杭州市 越野跑",
+    "distKm": 11.59,
+    "durMin": 159.0,
+    "cal": 1310.0,
+    "avgHR": 156.0,
+    "load": 310.9
+   },
    {
     "id": "667369645",
     "date": "2026-11-29",
@@ -79,10 +90,10 @@
     "load": 170.9
    }
   ],
-  "workoutCount": 1,
-  "totalKm": 10.01,
-  "totalMin": 54.0,
-  "totalCal": 589.0
+  "workoutCount": 2,
+  "totalKm": 21.6,
+  "totalMin": 213.0,
+  "totalCal": 1899.0
  },
  "series": [
   {
@@ -181,10 +192,10 @@
    "sleepH": 5.52,
    "sleepScore": 69,
    "rhr": 52,
-   "steps": 988
+   "steps": 20349
   }
  ],
- "restDays": 6,
+ "restDays": 0,
  "findings": [
   {
    "level": "good",
@@ -197,19 +208,19 @@
    "text": "昨晚只睡了 5.52 小时，低于近 30 天均值 6.7 小时。长期低于 6.5 小时会明显推高静息心率、降低训练效果。"
   },
   {
-   "level": "warn",
-   "title": "活动量偏低",
-   "text": "今日 988 步，仅为月均 6,468 步的 15%。"
+   "level": "good",
+   "title": "活动量充足",
+   "text": "今日 20,349 步，明显高于月均。"
   },
   {
-   "level": "bad",
-   "title": "已 6 天没运动",
-   "text": "连续多日未训练，运动习惯出现中断风险，建议先从 20~30 分钟的轻松跑或快走重启。"
+   "level": "good",
+   "title": "今天有运动",
+   "text": "今天已完成训练，注意做好拉伸与补水。"
   },
   {
    "level": "bad",
    "title": "训练负荷过高",
-   "text": "急性 / 慢性负荷比 2.15，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间。"
+   "text": "急性 / 慢性负荷比 3.06，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间。"
   },
   {
    "level": "warn",
@@ -217,17 +228,17 @@
    "text": "昨夜 HRV 53 ms，低于个人基线下限 59 ms（腕表整体趋势仍报平衡，但数值已经出界），周均 63 ms。连续往下走就该压量了。"
   },
   {
-   "level": "warn",
-   "title": "训练准备度 65 分 · 状态一般",
+   "level": "bad",
+   "title": "训练准备度 1 分 · 状态很差",
    "text": "腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇。"
   }
  ],
  "training": {
   "coverage": {
-   "total": 577,
-   "withTe": 577
+   "total": 578,
+   "withTe": 578
   },
-  "avg": 2.22,
+  "avg": 2.23,
   "dist": [
    {
     "label": "无明显效果",
@@ -269,15 +280,10 @@
     "color": "#ff6b6b",
     "lo": 4.99,
     "hi": 99.0,
-    "count": 30
+    "count": 31
    }
   ],
   "monthly": [
-   {
-    "key": "2025-11",
-    "n": 9,
-    "avg": 3.6
-   },
    {
     "key": "2025-12",
     "n": 1,
@@ -332,6 +338,11 @@
     "key": "2026-11",
     "n": 5,
     "avg": 2.98
+   },
+   {
+    "key": "2026-12",
+    "n": 1,
+    "avg": 5.0
    }
   ],
   "bySport": [
@@ -352,8 +363,8 @@
    },
    {
     "sport": "越野跑",
-    "n": 2,
-    "avg": 3.55
+    "n": 3,
+    "avg": 4.03
    },
    {
     "sport": "登山",
@@ -362,9 +373,9 @@
    }
   ],
   "window28": {
-   "count": 3,
-   "aerobic": 10.3,
-   "anaerobic": 3.1
+   "count": 4,
+   "aerobic": 15.3,
+   "anaerobic": 5.2
   }
  },
  "load": {
@@ -372,11 +383,11 @@
    "2026-09-07",
    "2026-12-05"
   ],
-  "acute": 24.4,
-  "chronic": 11.4,
-  "ratio": 2.15,
-  "load7": 170.9,
-  "load28": 318.6,
+  "acute": 68.8,
+  "chronic": 22.5,
+  "ratio": 3.06,
+  "load7": 481.8,
+  "load28": 629.5,
   "label": "负荷过高",
   "level": "bad",
   "sweet": [
@@ -1009,10 +1020,10 @@
    },
    {
     "date": "2026-12-05",
-    "load": 0,
-    "acute": 24.4,
-    "chronic": 11.4,
-    "ratio": 2.15
+    "load": 310.9,
+    "acute": 68.8,
+    "chronic": 22.5,
+    "ratio": 3.06
    }
   ]
  },
@@ -1063,7 +1074,7 @@
     "score": 73.0,
     "weight": 0.05,
     "value": "62",
-    "hint": "昨夜回充 62，白天消耗 36",
+    "hint": "昨夜回充 62，白天消耗 73",
     "effective": 5.0
    },
    {
@@ -1071,7 +1082,7 @@
     "label": "负荷平衡",
     "score": 45.0,
     "weight": 0.15,
-    "value": "ACWR 2.15",
+    "value": "ACWR 3.06",
     "hint": "负荷过高",
     "effective": 14.0
    }
@@ -1731,13 +1742,13 @@
     "hrvStatus": "BALANCED",
     "hrvLow": 59,
     "hrvUpper": 71,
-    "readinessScore": 65,
-    "readinessLevel": "MODERATE",
-    "readinessFeedback": "GOOD_SLEEP_HISTORY",
-    "acuteLoad": 87,
+    "readinessScore": 1,
+    "readinessLevel": "POOR",
+    "readinessFeedback": "LET_YOUR_BODY_RECOVER",
+    "acuteLoad": 483,
     "bbCharged": 62,
-    "bbDrained": 36,
-    "bbMin": 20,
+    "bbDrained": 73,
+    "bbMin": 12,
     "bbMax": 77,
     "respSleep": 17.0,
     "spo2SleepAvg": null,
@@ -1751,29 +1762,29 @@
    "vo2max": 54.0,
    "vo2maxDate": "2026-11-29",
    "loadAerobicLow": 123.2,
-   "loadAnaerobic": 24.5,
+   "loadAnaerobic": 50.8,
    "loadTargetLow": 211,
    "loadTargetHigh": 473,
    "loadFeedback": "AEROBIC_LOW_SHORTAGE",
    "deviceName": "Warden's 7X",
-   "fitnessAge": 25.1,
+   "fitnessAge": 25.2,
    "realAge": 33,
    "fitnessAgeAchievable": 27.0,
    "bmiValue": 19.5,
-   "enduranceScore": 5820,
+   "enduranceScore": 5894,
    "enduranceClass": 3,
    "enduranceNext": 5800,
-   "hillScore": 31,
+   "hillScore": 34,
    "hillClass": 2,
    "race": {
     "date": "2026-12-05",
-    "5k": 1379,
-    "10k": 2989,
-    "half": 6797,
-    "full": 15432
+    "5k": 1352,
+    "10k": 2935,
+    "half": 6681,
+    "full": 15191
    }
   }
  },
- "narrative": "昨晚睡了 5.52 小时、睡眠评分 69 分、其中深睡 0.98 小时、静息心率 52 bpm、走了 988 步。近 7 天共 1 次训练，累计 10.01 公里 / 54 分钟，最近一次是 2026-11-29 的跑步（10.01 公里）。需要留意的是：已 6 天没运动——连续多日未训练，运动习惯出现中断风险，建议先从 20~30 分钟的轻松跑或快走重启；训练负荷过高——急性 / 慢性负荷比 2.15，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间。做得好的地方：静息心率平稳。",
+ "narrative": "昨晚睡了 5.52 小时、睡眠评分 69 分、其中深睡 0.98 小时、静息心率 52 bpm、走了 20,349 步。近 7 天共 2 次训练，累计 21.6 公里 / 213 分钟，最近一次是 2026-12-05 的越野跑（11.59 公里）。需要留意的是：训练负荷过高——急性 / 慢性负荷比 3.06，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间；训练准备度 1 分 · 状态很差——腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇。做得好的地方：静息心率平稳、活动量充足、今天有运动。",
  "narrativeSource": "rule"
 }
