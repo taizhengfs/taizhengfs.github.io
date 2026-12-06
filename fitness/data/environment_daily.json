@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:00:04",
+  "generatedAt": "2026-12-06T14:30:00",
   "source": "本地 BLE 直采 LYWSD03MMC（书房「温度计」，mac a4:c1:38:78:21:bd）",
   "room": "study",
   "roomLabel": "书房",
@@ -24,10 +24,10 @@
       "2026-10-13",
       "2026-12-05"
     ],
-    "nightsMatched": 39,
+    "nightsMatched": 40,
     "nightsSpan": [
       "2026-10-14",
-      "2026-12-05"
+      "2026-12-06"
     ]
   },
   "latest": {
@@ -37,24 +37,24 @@
     "batteryV": 2.938
   },
   "today": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "room": "study",
     "roomLabel": "书房",
-    "tempAvg": 19.9,
-    "tempMin": 19.8,
-    "tempMax": 20.0,
-    "humAvg": 82.1,
-    "humMin": 81.0,
+    "tempAvg": 21.7,
+    "tempMin": 21.6,
+    "tempMax": 21.7,
+    "humAvg": 83.0,
+    "humMin": 83.0,
     "humMax": 83.0,
-    "samples": 85,
+    "samples": 4,
     "timeInTempBand": 1.0,
     "timeInHumBand": 0.0,
     "tempOk": true,
     "humOk": false,
-    "sleepScore": 69,
-    "sleepH": 5.52,
-    "deepPct": 17.8,
-    "awakeH": 0.43
+    "sleepScore": 53,
+    "sleepH": 7.37,
+    "deepPct": 15.2,
+    "awakeH": 1.55
   },
   "nights": [
     {
@@ -836,54 +836,74 @@
       "sleepH": 5.52,
       "deepPct": 17.8,
       "awakeH": 0.43
+    },
+    {
+      "date": "2026-12-06",
+      "room": "study",
+      "roomLabel": "书房",
+      "tempAvg": 21.7,
+      "tempMin": 21.6,
+      "tempMax": 21.7,
+      "humAvg": 83.0,
+      "humMin": 83.0,
+      "humMax": 83.0,
+      "samples": 4,
+      "timeInTempBand": 1.0,
+      "timeInHumBand": 0.0,
+      "tempOk": true,
+      "humOk": false,
+      "sleepScore": 53,
+      "sleepH": 7.37,
+      "deepPct": 15.2,
+      "awakeH": 1.55
     }
   ],
   "corr": {
     "temp_score": {
       "key": "temp_score",
       "name": "夜间温度 vs 睡眠评分",
-      "n": 33,
-      "r": 0.227,
-      "p": 0.2067,
-      "label": "弱不显著相关",
+      "n": 34,
+      "r": 0.069,
+      "p": 0.6997,
+      "label": "未见相关",
       "need": 0
     },
     "temp_awake": {
       "key": "temp_awake",
       "name": "夜间温度 vs 夜醒时长",
-      "n": 30,
-      "r": -0.048,
-      "p": 0.8033,
+      "n": 31,
+      "r": 0.183,
+      "p": 0.3279,
       "label": "未见相关",
       "need": 0
     },
     "temp_deep": {
       "key": "temp_deep",
       "name": "夜间温度 vs 深睡占比",
-      "n": 33,
-      "r": -0.175,
-      "p": 0.3316,
-      "label": "未见相关",
+      "n": 34,
+      "r": -0.247,
+      "p": 0.1608,
+      "label": "弱不显著相关",
       "need": 0
     },
     "hum_score": {
       "key": "hum_score",
       "name": "夜间湿度 vs 睡眠评分",
-      "n": 33,
-      "r": 0.123,
-      "p": 0.4999,
+      "n": 34,
+      "r": 0.06,
+      "p": 0.7386,
       "label": "未见相关",
       "need": 0
     },
     "hum_awake": {
       "key": "hum_awake",
       "name": "夜间湿度 vs 夜醒时长",
-      "n": 30,
-      "r": -0.059,
-      "p": 0.7593,
+      "n": 31,
+      "r": 0.039,
+      "p": 0.8362,
       "label": "未见相关",
       "need": 0
     }
   },
-  "signature": "7ad2e079b355ffe53d0f58a8ed0f1ce2"
+  "signature": "d18f710cba968ba54f051c7045a81f66"
 }
