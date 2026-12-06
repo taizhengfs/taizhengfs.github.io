@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T14:30:34",
+ "generatedAt": "2026-12-06T22:00:39",
  "range": {
   "start": "2026-06-16",
   "end": "2026-12-06",
@@ -4673,9 +4673,9 @@
    "respSleep": 17.0
   },
   {
-   "acuteLoad": 421,
+   "acuteLoad": 427,
    "bbCharged": 80,
-   "bbDrained": 16,
+   "bbDrained": 50,
    "bbMax": 85,
    "bbMin": 5,
    "date": "2026-12-06",
@@ -4685,7 +4685,7 @@
    "hrvStatus": "BALANCED",
    "hrvUpper": 71,
    "hrvWeekly": 62,
-   "rAcwrFactor": 44,
+   "rAcwrFactor": 43,
    "rHrvFactor": 95,
    "rSleepFactor": 36,
    "rSleepHistFactor": 58,
@@ -4693,7 +4693,7 @@
    "readinessFeedback": "TIME_TO_RECHARGE",
    "readinessLevel": "POOR",
    "readinessScore": 1,
-   "recoveryH": 3582,
+   "recoveryH": 3126,
    "respAwake": 14.0,
    "respHigh": 22.0,
    "respLow": 7.0,
