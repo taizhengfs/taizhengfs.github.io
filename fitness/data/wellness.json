@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T14:30:39",
+ "generatedAt": "2026-12-07T22:00:35",
  "range": {
   "start": "2026-06-16",
   "end": "2026-12-07",
@@ -4702,9 +4702,9 @@
   {
    "acuteLoad": 365,
    "bbCharged": 74,
-   "bbDrained": 55,
+   "bbDrained": 80,
    "bbMax": 99,
-   "bbMin": 27,
+   "bbMin": 21,
    "date": "2026-12-07",
    "hrvHigh": 95,
    "hrvLow": 59,
