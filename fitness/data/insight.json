@@ -1,14 +1,34 @@
 {
- "generatedAt": "2026-12-10T22:00:38",
- "asOf": "2026-12-10",
+ "generatedAt": "2026-12-11T07:00:42",
+ "asOf": "2026-12-11",
  "today": {
+  "date": "2026-12-11",
+  "rhr": 52,
+  "rhr7": 50.0,
+  "rhr30": 50.1,
+  "steps": null,
+  "steps7": 7146.0,
+  "steps30": 7128.0,
+  "sleepH": null,
+  "sleepScore": null,
+  "deepH": null,
+  "lightH": null,
+  "remH": null,
+  "awakeH": null,
+  "sleep7": 6.4,
+  "sleep30": 6.6,
+  "score7": 70.9,
+  "weight": null,
+  "deepPct": null
+ },
+ "yesterday": {
   "date": "2026-12-10",
   "rhr": 45,
   "rhr7": 49.4,
   "rhr30": 50.0,
-  "steps": 5970,
-  "steps7": 7015.0,
-  "steps30": 7097.0,
+  "steps": 6886,
+  "steps7": 7146.0,
+  "steps30": 7128.0,
   "sleepH": 7.11,
   "sleepScore": 83,
   "deepH": 1.4,
@@ -21,50 +41,30 @@
   "weight": null,
   "deepPct": 19.7
  },
- "yesterday": {
-  "date": "2026-12-09",
-  "rhr": 50,
-  "rhr7": 50.1,
-  "rhr30": 50.0,
-  "steps": 5002,
-  "steps7": 6724.0,
-  "steps30": 7061.0,
-  "sleepH": 4.63,
-  "sleepScore": 57,
-  "deepH": 1.75,
-  "lightH": 2.33,
-  "remH": 0.55,
-  "awakeH": 0.22,
-  "sleep7": 6.4,
-  "sleep30": 6.6,
-  "score7": 71.1,
-  "weight": null,
-  "deepPct": 37.8
- },
  "week": {
   "range": [
-   "2026-12-04",
-   "2026-12-10"
+   "2026-12-05",
+   "2026-12-11"
   ],
   "cur": {
-   "sleepAvg": 6.38,
-   "scoreAvg": 70.9,
-   "rhrAvg": 49.4,
-   "stepsAvg": 7015.0,
-   "activeDays": 6
+   "sleepAvg": 6.37,
+   "scoreAvg": 69.3,
+   "rhrAvg": 50.0,
+   "stepsAvg": 7454.0,
+   "activeDays": 5
   },
   "prev": {
-   "sleepAvg": 7.09,
-   "scoreAvg": 78.3,
-   "rhrAvg": 49.7,
-   "stepsAvg": 8994.0,
+   "sleepAvg": 6.92,
+   "scoreAvg": 78.0,
+   "rhrAvg": 49.6,
+   "stepsAvg": 8385.0,
    "activeDays": 7
   },
   "delta": {
-   "sleepAvg": -0.71,
-   "rhrAvg": -0.3,
-   "stepsAvg": -1979.0,
-   "scoreAvg": -7.4
+   "sleepAvg": -0.55,
+   "rhrAvg": 0.4,
+   "stepsAvg": -931.0,
+   "scoreAvg": -8.7
   },
   "workouts": [
    {
@@ -96,13 +96,6 @@
   "totalCal": 1439.0
  },
  "series": [
-  {
-   "date": "2026-11-27",
-   "sleepH": 7.63,
-   "sleepScore": 82,
-   "rhr": 49,
-   "steps": 9555
-  },
   {
    "date": "2026-11-28",
    "sleepH": 6.97,
@@ -192,50 +185,37 @@
    "sleepH": 7.11,
    "sleepScore": 83,
    "rhr": 45,
-   "steps": 5970
+   "steps": 6886
+  },
+  {
+   "date": "2026-12-11",
+   "sleepH": null,
+   "sleepScore": null,
+   "rhr": 52,
+   "steps": null
   }
  ],
- "restDays": 4,
+ "restDays": 5,
  "findings": [
   {
    "level": "good",
-   "title": "静息心率偏低",
-   "text": "今日静息心率 45 bpm，比近 30 天均值低 5 拍，说明心血管恢复状态不错。"
-  },
-  {
-   "level": "info",
-   "title": "睡眠时长一般",
-   "text": "昨晚 7.11 小时，略低于月均 6.6 小时。"
-  },
-  {
-   "level": "good",
-   "title": "睡眠质量优秀",
-   "text": "睡眠评分 83 分，属于高质量睡眠。"
+   "title": "静息心率平稳",
+   "text": "今日 52 bpm，与月均 50.1 bpm 基本持平。"
   },
   {
    "level": "warn",
-   "title": "已 4 天没运动",
+   "title": "已 5 天没运动",
    "text": "接近一周未训练，心肺刺激开始衰减，建议安排一次中低强度有氧。"
   },
   {
    "level": "warn",
    "title": "本周睡眠下滑",
-   "text": "近 7 天平均睡眠 6.38 小时，比上周少了 0.7 小时。"
+   "text": "近 7 天平均睡眠 6.37 小时，比上周少了 0.6 小时。"
   },
   {
    "level": "bad",
    "title": "训练负荷过高",
    "text": "急性 / 慢性负荷比 1.99，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间。"
-  },
-  {
-   "level": "good",
-   "title": "HRV 处于基线内",
-   "text": "昨夜 HRV 73 ms，在本人的平衡区间内，周均 62 ms，恢复状态稳定。"
-  },
-  {
-   "level": "bad",
-   "title": "训练准备度 49 分 · 状态偏低",
-   "text": "腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇。"
   }
  ],
  "training": {
@@ -385,8 +365,8 @@
  },
  "load": {
   "range": [
-   "2026-09-12",
-   "2026-12-10"
+   "2026-09-13",
+   "2026-12-11"
   ],
   "acute": 45.0,
   "chronic": 22.6,
@@ -400,13 +380,6 @@
    1.3
   ],
   "series": [
-   {
-    "date": "2026-09-12",
-    "load": 10.6,
-    "acute": 1.5,
-    "chronic": 6.6,
-    "ratio": 0.23
-   },
    {
     "date": "2026-09-13",
     "load": 0,
@@ -1029,58 +1002,38 @@
     "acute": 45.0,
     "chronic": 22.6,
     "ratio": 1.99
+   },
+   {
+    "date": "2026-12-11",
+    "load": 0,
+    "acute": 45.0,
+    "chronic": 22.6,
+    "ratio": 1.99
    }
   ]
  },
  "readiness": {
-  "score": 85,
-  "level": "excellent",
-  "label": "状态极佳",
+  "score": 65,
+  "level": "warn",
+  "label": "一般，悠着点",
   "comps": [
-   {
-    "key": "sleep",
-    "label": "睡眠",
-    "score": 83.0,
-    "weight": 0.3,
-    "value": "83 分",
-    "hint": "睡了 7.11 小时",
-    "effective": 29.0
-   },
-   {
-    "key": "duration",
-    "label": "睡眠时长",
-    "score": 90.0,
-    "weight": 0.1,
-    "value": "7.11 h",
-    "hint": "目标 7.5 小时",
-    "effective": 10.0
-   },
    {
     "key": "rhr",
     "label": "静息心率",
-    "score": 92.0,
+    "score": 89.0,
     "weight": 0.2,
-    "value": "45 bpm",
-    "hint": "月均 50.0，偏离 -5",
-    "effective": 19.0
-   },
-   {
-    "key": "hrv",
-    "label": "HRV 心率变异",
-    "score": 100.0,
-    "weight": 0.25,
-    "value": "73 ms",
-    "hint": "基线区间 60–71 ms",
-    "effective": 24.0
+    "value": "52 bpm",
+    "hint": "月均 50.1，偏离 +2",
+    "effective": 50.0
    },
    {
     "key": "battery",
     "label": "身体电量",
-    "score": 98.0,
+    "score": 30.0,
     "weight": 0.05,
-    "value": "83",
-    "hint": "昨夜回充 83，白天消耗 89",
-    "effective": 5.0
+    "value": "13",
+    "hint": "昨夜回充 13，白天消耗 2",
+    "effective": 12.0
    },
    {
     "key": "load",
@@ -1089,41 +1042,21 @@
     "weight": 0.15,
     "value": "ACWR 1.99",
     "hint": "负荷过高",
-    "effective": 14.0
+    "effective": 37.0
    }
   ],
-  "missing": []
+  "missing": [
+   "hrv"
+  ]
  },
  "wellness": {
   "available": true,
   "range": {
    "start": "2026-06-16",
-   "end": "2026-12-10",
-   "days": 178
+   "end": "2026-12-11",
+   "days": 179
   },
   "daily": [
-   {
-    "date": "2026-11-11",
-    "hrvNight": 68,
-    "hrvWeekly": 65,
-    "hrvStatus": "BALANCED",
-    "hrvLow": 60,
-    "hrvUpper": 72,
-    "readinessScore": 83,
-    "readinessLevel": "HIGH",
-    "readinessFeedback": "WELL_RECOVERED",
-    "acuteLoad": 34,
-    "bbCharged": 94,
-    "bbDrained": 86,
-    "bbMin": 7,
-    "bbMax": 91,
-    "respSleep": 15.0,
-    "spo2SleepAvg": null,
-    "respAwake": 14.0,
-    "respLow": 8.0,
-    "respHigh": 24.0,
-    "spo2Lowest": null
-   },
    {
     "date": "2026-11-12",
     "hrvNight": 57,
@@ -1747,13 +1680,13 @@
     "hrvStatus": "BALANCED",
     "hrvLow": 60,
     "hrvUpper": 71,
-    "readinessScore": 49,
-    "readinessLevel": "LOW",
-    "readinessFeedback": "FOCUS_ON_ENERGY_LEVELS",
+    "readinessScore": 50,
+    "readinessLevel": "MODERATE",
+    "readinessFeedback": "GOOD_SLEEP_LAST_NIGHT",
     "acuteLoad": 201,
-    "bbCharged": 83,
-    "bbDrained": 89,
-    "bbMin": 12,
+    "bbCharged": 98,
+    "bbDrained": 96,
+    "bbMin": 5,
     "bbMax": 100,
     "respSleep": 15.0,
     "spo2SleepAvg": null,
@@ -1761,40 +1694,44 @@
     "respLow": 7.0,
     "respHigh": 22.0,
     "spo2Lowest": null
+   },
+   {
+    "date": "2026-12-11",
+    "hrvNight": null,
+    "hrvWeekly": null,
+    "hrvStatus": null,
+    "hrvLow": null,
+    "hrvUpper": null,
+    "readinessScore": null,
+    "readinessLevel": null,
+    "readinessFeedback": null,
+    "acuteLoad": null,
+    "bbCharged": 13,
+    "bbDrained": 2,
+    "bbMin": 20,
+    "bbMax": 30,
+    "respSleep": null,
+    "spo2SleepAvg": null,
+    "respAwake": null,
+    "respLow": null,
+    "respHigh": null,
+    "spo2Lowest": null
    }
   ],
   "latest": {
-   "vo2max": 54.0,
-   "vo2maxDate": "2026-11-29",
-   "loadAerobicLow": 123.2,
-   "loadAnaerobic": 50.8,
-   "loadTargetLow": 211,
-   "loadTargetHigh": 473,
-   "loadFeedback": "AEROBIC_LOW_SHORTAGE",
-   "deviceName": "Warden's 7X",
    "fitnessAge": 25.2,
    "realAge": 33,
    "fitnessAgeAchievable": 27.0,
    "bmiValue": 19.5,
-   "enduranceScore": 5861,
-   "enduranceClass": 3,
-   "enduranceNext": 5800,
-   "hillScore": 34,
-   "hillClass": 2,
    "race": {
-    "date": "2026-12-10",
-    "5k": 1364,
-    "10k": 2964,
-    "half": 6748,
-    "full": 15297
+    "date": "2026-12-11",
+    "5k": 1367,
+    "10k": 2971,
+    "half": 6764,
+    "full": 15323
    }
   }
  },
- "narrative": "昨晚睡了 7.11 小时、睡眠评分 83 分、其中深睡 1.4 小时、静息心率 45 bpm、走了 5,970 步。近 7 天共 2 次训练，累计 16.72 公里 / 193 分钟，最近一次是 2026-12-06 的骑行（5.13 公里）。需要留意的是：训练负荷过高——急性 / 慢性负荷比 1.99，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间；训练准备度 49 分 · 状态偏低——腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇。做得好的地方：静息心率偏低、睡眠质量优秀、HRV 处于基线内。",
- "narrativeSource": "rule",
- "aiNarrative": "方盛，昨天押的「只盯时长」兑现大半：4.63→7.11 小时、评分 57→83，睡眠债补回 2.5 小时，差 0.4 小时没够到 8 小时。结构还反转了——前晚深睡 37.8%、REM 塌到 0.55 的「短而深」，昨晚变成深睡 19.7%、REM 回 1.53，时长补回、结构摊平。恢复端全面高光：HRV 73ms 冲出 60–71 基线上沿、静息心率 45 比月均低 5 拍、电量回充 82，本地状态分 85 excellent（昨天才 70），腕表准备度也从 31 LOW 爬到 50 MODERATE。但负荷端纹丝不动：ACWR 1.99 连冻第五天，急性 45/慢性 22.6 一天没缩，病根是 12-05 越野跑 310.9 压在 7 天窗口，得等 12-12 滚出去才松。今天最清楚的就是这个背离——恢复满格、六项里五项漂亮，唯独负荷平衡 45 分拖着，越这时候越不能手痒上强度。房间继续掉链子：传感器断更第四天，昨晚数据全缺、缺口扩到四夜，相关系数 p 值全不显著，只摆事实不归因。",
- "aiAdvice": "1. 恢复满格但红灯没灭：今天仍零强度，最多 30 分钟快走把步数从 26 拉到 4000 以上、心率 100–110 bpm、负荷 ≤10，不碰任何强度课。\n2. 今晚 21:30 上床、目标 7.5 小时，把昨晚差的 0.4 小时补齐，睡前 90 分钟断屏；时长站住 7 字头就行，深睡别再追。\n3. 温湿度传感器断更第四天（数据停在 12-05 21:26）：今天必须重连蓝牙、换电池，恢复每 10 分钟采样，把 12-06 起四个夜晚的缺口补回来。\n4. 湿度连续超标（最近有效夜 83%、0% 在带内）：除湿机改连续排水、整夜最高档，目标整夜 55–60% RH；温度已稳进 20–22°C 带内，设置别动。\n5. 盯住 12-12（周六）：越野跑滚出 7 天窗口后复核 ACWR，跌回 ≤1.3 再解 Zone2 骑行 40 分钟 115–125 bpm、负荷 ≤25；在此之前不排正式课。",
- "aiModel": "WorkBuddy AI",
- "aiAt": "2026-12-10T08:19:34",
- "aiSource": "diary"
+ "narrative": "静息心率 52 bpm。近 7 天共 2 次训练，累计 16.72 公里 / 193 分钟，最近一次是 2026-12-06 的骑行（5.13 公里）。需要留意的是：训练负荷过高——急性 / 慢性负荷比 1.99，超过 1.5 的受伤风险线。建议本周削减训练量或改为低强度，给身体吸收的时间；已 5 天没运动——接近一周未训练，心肺刺激开始衰减，建议安排一次中低强度有氧。做得好的地方：静息心率平稳。",
+ "narrativeSource": "rule"
 }
