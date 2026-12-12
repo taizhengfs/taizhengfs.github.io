@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T14:30:35",
+ "generatedAt": "2026-12-12T17:00:41",
  "range": {
   "start": "2026-06-16",
   "end": "2026-12-12",
@@ -4837,9 +4837,9 @@
   {
    "acuteLoad": 837,
    "bbCharged": 57,
-   "bbDrained": 65,
+   "bbDrained": 72,
    "bbMax": 79,
-   "bbMin": 16,
+   "bbMin": 9,
    "date": "2026-12-12",
    "hrvHigh": 107,
    "hrvLow": 59,
@@ -4856,7 +4856,7 @@
    "readinessLevel": "POOR",
    "readinessScore": 3,
    "recoveryH": 5760,
-   "respAwake": 14.0,
+   "respAwake": 13.0,
    "respHigh": 20.0,
    "respLow": 8.0,
    "respSleep": 16.0
