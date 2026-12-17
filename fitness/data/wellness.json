@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-17T22:00:39",
+ "generatedAt": "2026-12-18T07:00:43",
  "range": {
   "start": "2026-06-16",
-  "end": "2026-12-17",
-  "days": 185
+  "end": "2026-12-18",
+  "days": 186
  },
  "daily": [
   {
@@ -4971,10 +4971,10 @@
   },
   {
    "acuteLoad": 358,
-   "bbCharged": 81,
-   "bbDrained": 81,
+   "bbCharged": 94,
+   "bbDrained": 89,
    "bbMax": 93,
-   "bbMin": 13,
+   "bbMin": 5,
    "date": "2026-12-17",
    "hrvHigh": 85,
    "hrvLow": 59,
@@ -4992,6 +4992,32 @@
    "readinessScore": 57,
    "recoveryH": 1,
    "respAwake": 14.0,
+   "respHigh": 24.0,
+   "respLow": 7.0,
+   "respSleep": 14.0
+  },
+  {
+   "acuteLoad": 286,
+   "bbCharged": 79,
+   "bbDrained": 0,
+   "bbMax": 97,
+   "bbMin": 18,
+   "date": "2026-12-18",
+   "hrvHigh": 96,
+   "hrvLow": 60,
+   "hrvNight": 71,
+   "hrvStatus": "BALANCED",
+   "hrvUpper": 71,
+   "hrvWeekly": 68,
+   "rAcwrFactor": 93,
+   "rHrvFactor": 84,
+   "rSleepFactor": 58,
+   "rSleepHistFactor": 58,
+   "rStressFactor": 42,
+   "readinessFeedback": "BALANCE_STRESS_AND_RECOVERY",
+   "readinessLevel": "MODERATE",
+   "readinessScore": 54,
+   "recoveryH": 1,
    "respHigh": 22.0,
    "respLow": 7.0,
    "respSleep": 14.0
@@ -5010,17 +5036,17 @@
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5868,
+  "enduranceScore": 5867,
   "enduranceClass": 3,
   "enduranceNext": 5800,
   "hillScore": 37,
   "hillClass": 2,
   "race": {
-   "date": "2026-12-17",
-   "5k": 1357,
-   "10k": 2906,
-   "half": 6653,
-   "full": 15273
+   "date": "2026-12-18",
+   "5k": 1358,
+   "10k": 2908,
+   "half": 6659,
+   "full": 15278
   }
  }
 }
