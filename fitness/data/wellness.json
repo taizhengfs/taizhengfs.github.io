@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:00:35",
+ "generatedAt": "2026-12-20T22:00:37",
  "range": {
   "start": "2026-06-16",
   "end": "2026-12-20",
@@ -5051,11 +5051,11 @@
    "respSleep": 15.0
   },
   {
-   "acuteLoad": 143,
-   "bbCharged": 52,
-   "bbDrained": 12,
+   "acuteLoad": 167,
+   "bbCharged": 53,
+   "bbDrained": 61,
    "bbMax": 100,
-   "bbMin": 49,
+   "bbMin": 41,
    "date": "2026-12-20",
    "hrvHigh": 88,
    "hrvLow": 60,
@@ -5070,9 +5070,9 @@
    "rStressFactor": 59,
    "readinessFeedback": "FIND_TIME_TO_RELAX",
    "readinessLevel": "LOW",
-   "readinessScore": 44,
-   "recoveryH": 131,
-   "respAwake": 14.0,
+   "readinessScore": 41,
+   "recoveryH": 440,
+   "respAwake": 13.0,
    "respHigh": 20.0,
    "respLow": 8.0,
    "respSleep": 15.0
@@ -5081,7 +5081,7 @@
  "latest": {
   "vo2max": 53.0,
   "vo2maxDate": "2026-12-12",
-  "loadAerobicLow": 0.0,
+  "loadAerobicLow": 16.0,
   "loadAnaerobic": 161.9,
   "loadTargetLow": 208,
   "loadTargetHigh": 471,
@@ -5091,17 +5091,17 @@
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5823,
+  "enduranceScore": 5833,
   "enduranceClass": 3,
   "enduranceNext": 5800,
-  "hillScore": 36,
+  "hillScore": 37,
   "hillClass": 2,
   "race": {
    "date": "2026-12-20",
-   "5k": 1376,
-   "10k": 2946,
-   "half": 6748,
-   "full": 15421
+   "5k": 1372,
+   "10k": 2937,
+   "half": 6728,
+   "full": 15387
   }
  }
 }
