@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20T22:00:37",
+ "generatedAt": "2026-12-21T07:00:37",
  "range": {
   "start": "2026-06-16",
-  "end": "2026-12-20",
-  "days": 188
+  "end": "2026-12-21",
+  "days": 189
  },
  "daily": [
   {
@@ -5076,32 +5076,36 @@
    "respHigh": 20.0,
    "respLow": 8.0,
    "respSleep": 15.0
+  },
+  {
+   "acuteLoad": 167,
+   "bbCharged": 35,
+   "bbDrained": 0,
+   "bbMax": 97,
+   "bbMin": 62,
+   "date": "2026-12-21",
+   "rAcwrFactor": 100,
+   "rHrvFactor": 81,
+   "rSleepFactor": 0,
+   "rSleepHistFactor": 43,
+   "rStressFactor": 59,
+   "readinessFeedback": "GOOD_SLEEP_HISTORY",
+   "readinessLevel": "MODERATE",
+   "readinessScore": 67,
+   "recoveryH": 49
   }
  ],
  "latest": {
-  "vo2max": 53.0,
-  "vo2maxDate": "2026-12-12",
-  "loadAerobicLow": 16.0,
-  "loadAnaerobic": 161.9,
-  "loadTargetLow": 208,
-  "loadTargetHigh": 471,
-  "loadFeedback": "AEROBIC_LOW_SHORTAGE",
-  "deviceName": "Warden's 7X",
   "fitnessAge": 25.1,
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5833,
-  "enduranceClass": 3,
-  "enduranceNext": 5800,
-  "hillScore": 37,
-  "hillClass": 2,
   "race": {
-   "date": "2026-12-20",
-   "5k": 1372,
-   "10k": 2937,
-   "half": 6728,
-   "full": 15387
+   "date": "2026-12-21",
+   "5k": 1373,
+   "10k": 2940,
+   "half": 6736,
+   "full": 15395
   }
  }
 }
