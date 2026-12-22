@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22T14:30:37",
+ "generatedAt": "2026-12-23T07:00:48",
  "range": {
   "start": "2026-06-16",
-  "end": "2026-12-22",
-  "days": 190
+  "end": "2026-12-23",
+  "days": 191
  },
  "daily": [
   {
@@ -5106,10 +5106,10 @@
   },
   {
    "acuteLoad": 19,
-   "bbCharged": 52,
-   "bbDrained": 43,
+   "bbCharged": 57,
+   "bbDrained": 70,
    "bbMax": 75,
-   "bbMin": 23,
+   "bbMin": 5,
    "date": "2026-12-22",
    "hrvHigh": 80,
    "hrvLow": 60,
@@ -5126,36 +5126,40 @@
    "readinessLevel": "LOW",
    "readinessScore": 35,
    "recoveryH": 260,
-   "respAwake": 15.0,
-   "respHigh": 20.0,
+   "respAwake": 14.0,
+   "respHigh": 24.0,
    "respLow": 7.0,
    "respSleep": 15.0
+  },
+  {
+   "acuteLoad": 19,
+   "bbCharged": 11,
+   "bbDrained": 0,
+   "bbMax": 31,
+   "bbMin": 20,
+   "date": "2026-12-23",
+   "rAcwrFactor": 100,
+   "rHrvFactor": 100,
+   "rSleepFactor": 0,
+   "rSleepHistFactor": 35,
+   "rStressFactor": 39,
+   "readinessFeedback": "RECOVERED_AND_READY",
+   "readinessLevel": "MODERATE",
+   "readinessScore": 71,
+   "recoveryH": 0
   }
  ],
  "latest": {
-  "vo2max": 53.0,
-  "vo2maxDate": "2026-12-12",
-  "loadAerobicLow": 16.0,
-  "loadAnaerobic": 161.9,
-  "loadTargetLow": 208,
-  "loadTargetHigh": 471,
-  "loadFeedback": "AEROBIC_LOW_SHORTAGE",
-  "deviceName": "Warden's 7X",
   "fitnessAge": 25.1,
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5829,
-  "enduranceClass": 3,
-  "enduranceNext": 5800,
-  "hillScore": 37,
-  "hillClass": 2,
   "race": {
-   "date": "2026-12-22",
-   "5k": 1374,
-   "10k": 2943,
-   "half": 6745,
-   "full": 15403
+   "date": "2026-12-23",
+   "5k": 1382,
+   "10k": 2962,
+   "half": 6788,
+   "full": 15470
   }
  }
 }
