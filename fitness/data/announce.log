@@ -54,3 +54,4 @@
 {"ts": "2026-12-23T07:20:13", "chars": 31, "text": "早上好。昨晚没有睡眠数据。今天训练准备度七十一分，可以正常练。", "say_rc": 0, "notify_rc": 0, "bark": "未配置（data/notify.json 里填 bark 可推到手机）"}
 {"ts": "2026-12-24T07:20:34", "chars": 22, "text": "早上好。昨晚没有睡眠数据。今天按原计划训练。", "say_rc": 0, "notify_rc": 0, "bark": "未配置（data/notify.json 里填 bark 可推到手机）"}
 {"ts": "2026-12-25T07:20:11", "chars": 30, "text": "早上好。昨晚没有睡眠数据。今天训练准备度七十分，可以正常练。", "say_rc": 0, "notify_rc": 0, "bark": "未配置（data/notify.json 里填 bark 可推到手机）"}
+{"ts": "2026-12-26T08:15:08", "chars": 31, "text": "早上好。昨晚没有睡眠数据。今天准备度六十八分，做中低强度就行。", "say_rc": 0, "notify_rc": 0, "bark": "未配置（data/notify.json 里填 bark 可推到手机）"}
