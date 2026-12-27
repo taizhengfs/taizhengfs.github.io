@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-27T07:00:37",
+ "generatedAt": "2026-12-27T08:11:57",
  "asOf": "2026-12-27",
  "today": {
   "date": "2026-12-27",
-  "rhr": 53,
-  "rhr7": 49.7,
+  "rhr": 51,
+  "rhr7": 49.4,
   "rhr30": 49.1,
-  "steps": 115,
-  "steps7": 4413.0,
-  "steps30": 7246.0,
+  "steps": 145,
+  "steps7": 4418.0,
+  "steps30": 7247.0,
   "sleepH": null,
   "sleepScore": null,
   "deepH": null,
@@ -49,8 +49,8 @@
   "cur": {
    "sleepAvg": 6.19,
    "scoreAvg": 69.7,
-   "rhrAvg": 49.7,
-   "stepsAvg": 4413.0,
+   "rhrAvg": 49.4,
+   "stepsAvg": 4418.0,
    "activeDays": 5
   },
   "prev": {
@@ -62,8 +62,8 @@
   },
   "delta": {
    "sleepAvg": -0.42,
-   "rhrAvg": 2.6,
-   "stepsAvg": -2179.0,
+   "rhrAvg": 2.3,
+   "stepsAvg": -2174.0,
    "scoreAvg": -2.3
   },
   "workouts": [],
@@ -168,21 +168,21 @@
    "date": "2026-12-27",
    "sleepH": null,
    "sleepScore": null,
-   "rhr": 53,
-   "steps": 115
+   "rhr": 51,
+   "steps": 145
   }
  ],
  "restDays": 7,
  "findings": [
   {
-   "level": "warn",
-   "title": "静息心率偏高",
-   "text": "今日静息心率 53 bpm，比近 30 天均值高 4 拍。常见于恢复不足、压力大、睡眠债或饮酒，也可能是感冒前兆，建议今晚早睡并观察明天。"
+   "level": "good",
+   "title": "静息心率平稳",
+   "text": "今日 51 bpm，与月均 49.1 bpm 基本持平。"
   },
   {
    "level": "warn",
    "title": "活动量偏低",
-   "text": "今日 115 步，仅为月均 7,246 步的 2%。"
+   "text": "今日 145 步，仅为月均 7,247 步的 2%。"
   },
   {
    "level": "bad",
@@ -192,7 +192,7 @@
   {
    "level": "warn",
    "title": "本周静息心率上升",
-   "text": "近 7 天静息心率均值 49.7 bpm，比上周高 2.6 拍，留意是否训练过量。"
+   "text": "近 7 天静息心率均值 49.4 bpm，比上周高 2.3 拍，留意是否训练过量。"
   },
   {
    "level": "warn",
@@ -1000,26 +1000,26 @@
   ]
  },
  "readiness": {
-  "score": 69,
-  "level": "warn",
-  "label": "一般，悠着点",
+  "score": 79,
+  "level": "good",
+  "label": "状态良好",
   "comps": [
    {
     "key": "rhr",
     "label": "静息心率",
-    "score": 77.0,
+    "score": 89.0,
     "weight": 0.2,
-    "value": "53 bpm",
-    "hint": "月均 49.1，偏离 +4",
+    "value": "51 bpm",
+    "hint": "月均 49.1，偏离 +2",
     "effective": 50.0
    },
    {
     "key": "battery",
     "label": "身体电量",
-    "score": 30.0,
+    "score": 61.0,
     "weight": 0.05,
-    "value": "7",
-    "hint": "昨夜回充 7，白天消耗 2",
+    "value": "52",
+    "hint": "昨夜回充 52，白天消耗 3",
     "effective": 12.0
    },
    {
@@ -1693,10 +1693,10 @@
     "readinessLevel": null,
     "readinessFeedback": null,
     "acuteLoad": null,
-    "bbCharged": 7,
-    "bbDrained": 2,
+    "bbCharged": 52,
+    "bbDrained": 3,
     "bbMin": 35,
-    "bbMax": 41,
+    "bbMax": 86,
     "respSleep": null,
     "spo2SleepAvg": null,
     "respAwake": null,
@@ -1719,6 +1719,6 @@
    }
   }
  },
- "narrative": "静息心率 53 bpm、走了 115 步。最近一次运动还是在 7 天前。需要留意的是：已 7 天没运动——连续多日未训练，运动习惯出现中断风险，建议先从 20~30 分钟的轻松跑或快走重启；静息心率偏高——今日静息心率 53 bpm，比近 30 天均值高 4 拍。常见于恢复不足、压力大、睡眠债或饮酒，也可能是感冒前兆，建议今晚早睡并观察明天。",
+ "narrative": "静息心率 51 bpm、走了 145 步。最近一次运动还是在 7 天前。需要留意的是：已 7 天没运动——连续多日未训练，运动习惯出现中断风险，建议先从 20~30 分钟的轻松跑或快走重启；活动量偏低——今日 145 步，仅为月均 7,247 步的 2%。做得好的地方：静息心率平稳。",
  "narrativeSource": "rule"
 }
