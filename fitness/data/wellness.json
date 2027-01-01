@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:30:34",
+ "generatedAt": "2027-01-01T22:00:45",
  "range": {
   "start": "2026-06-16",
   "end": "2027-01-01",
@@ -5375,11 +5375,11 @@
    "respSleep": 16.0
   },
   {
-   "acuteLoad": 28,
+   "acuteLoad": 71,
    "bbCharged": 42,
-   "bbDrained": 5,
+   "bbDrained": 69,
    "bbMax": 99,
-   "bbMin": 57,
+   "bbMin": 30,
    "date": "2027-01-01",
    "hrvHigh": 83,
    "hrvLow": 61,
@@ -5392,11 +5392,11 @@
    "rSleepFactor": 55,
    "rSleepHistFactor": 58,
    "rStressFactor": 49,
-   "readinessFeedback": "LISTEN_TO_YOUR_BODY",
-   "readinessLevel": "MODERATE",
-   "readinessScore": 53,
-   "recoveryH": 1,
-   "respAwake": 16.0,
+   "readinessFeedback": "TAKE_IT_EASY",
+   "readinessLevel": "LOW",
+   "readinessScore": 43,
+   "recoveryH": 809,
+   "respAwake": 13.0,
    "respHigh": 20.0,
    "respLow": 7.0,
    "respSleep": 15.0
@@ -5405,7 +5405,7 @@
  "latest": {
   "vo2max": 53.0,
   "vo2maxDate": "2026-12-12",
-  "loadAerobicLow": 51.0,
+  "loadAerobicLow": 79.8,
   "loadAnaerobic": 161.9,
   "loadTargetLow": 208,
   "loadTargetHigh": 471,
@@ -5415,17 +5415,17 @@
   "realAge": 33,
   "fitnessAgeAchievable": 27.0,
   "bmiValue": 19.5,
-  "enduranceScore": 5769,
+  "enduranceScore": 5786,
   "enduranceClass": 2,
   "enduranceNext": 5800,
-  "hillScore": 38,
+  "hillScore": 39,
   "hillClass": 2,
   "race": {
    "date": "2027-01-01",
-   "5k": 1400,
-   "10k": 3007,
-   "half": 6891,
-   "full": 15606
+   "5k": 1393,
+   "10k": 2991,
+   "half": 6862,
+   "full": 15547
   }
  }
 }
