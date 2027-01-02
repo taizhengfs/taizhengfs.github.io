@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-02T07:00:58",
+ "generatedAt": "2027-01-02T08:08:54",
  "asOf": "2027-01-02",
  "today": {
   "date": "2027-01-02",
   "rhr": 50,
   "rhr7": 50.1,
   "rhr30": 49.1,
-  "steps": 26,
-  "steps7": 8097.0,
-  "steps30": 7351.0,
+  "steps": 150,
+  "steps7": 8115.0,
+  "steps30": 7355.0,
   "sleepH": 5.49,
   "sleepScore": 70,
   "deepH": 2.3,
@@ -50,7 +50,7 @@
    "sleepAvg": 6.5,
    "scoreAvg": 74.1,
    "rhrAvg": 50.1,
-   "stepsAvg": 8097.0,
+   "stepsAvg": 8115.0,
    "activeDays": 6
   },
   "prev": {
@@ -63,7 +63,7 @@
   "delta": {
    "sleepAvg": 0.11,
    "rhrAvg": 1.0,
-   "stepsAvg": 1811.0,
+   "stepsAvg": 1829.0,
    "scoreAvg": 7.1
   },
   "workouts": [
@@ -192,7 +192,7 @@
    "sleepH": 5.49,
    "sleepScore": 70,
    "rhr": 50,
-   "steps": 26
+   "steps": 150
   }
  ],
  "restDays": 1,
@@ -215,7 +215,7 @@
   {
    "level": "warn",
    "title": "活动量偏低",
-   "text": "今日 26 步，仅为月均 7,351 步的 0%。"
+   "text": "今日 150 步，仅为月均 7,355 步的 2%。"
   },
   {
    "level": "info",
@@ -1071,10 +1071,10 @@
    {
     "key": "battery",
     "label": "身体电量",
-    "score": 53.0,
+    "score": 55.0,
     "weight": 0.05,
-    "value": "45",
-    "hint": "昨夜回充 45，白天消耗 —",
+    "value": "47",
+    "hint": "昨夜回充 47，白天消耗 —",
     "effective": 5.0
    },
    {
@@ -1746,10 +1746,10 @@
     "readinessLevel": "MODERATE",
     "readinessFeedback": "LISTEN_TO_YOUR_BODY",
     "acuteLoad": 61,
-    "bbCharged": 45,
+    "bbCharged": 47,
     "bbDrained": 0,
     "bbMin": 45,
-    "bbMax": 90,
+    "bbMax": 92,
     "respSleep": 16.0,
     "spo2SleepAvg": null,
     "respAwake": 15.0,
@@ -1785,6 +1785,6 @@
    }
   }
  },
- "narrative": "昨晚睡了 5.49 小时、睡眠评分 70 分、其中深睡 2.3 小时、静息心率 50 bpm、走了 26 步。近 7 天共 2 次训练，累计 14.54 公里 / 408 分钟，最近一次是 2027-01-01 的徒步（6.28 公里）。需要留意的是：睡眠不足——昨晚只睡了 5.49 小时，低于近 30 天均值 6.5 小时。长期低于 6.5 小时会明显推高静息心率、降低训练效果；活动量偏低——今日 26 步，仅为月均 7,351 步的 0%。做得好的地方：静息心率平稳、深睡充足。",
+ "narrative": "昨晚睡了 5.49 小时、睡眠评分 70 分、其中深睡 2.3 小时、静息心率 50 bpm、走了 150 步。近 7 天共 2 次训练，累计 14.54 公里 / 408 分钟，最近一次是 2027-01-01 的徒步（6.28 公里）。需要留意的是：睡眠不足——昨晚只睡了 5.49 小时，低于近 30 天均值 6.5 小时。长期低于 6.5 小时会明显推高静息心率、降低训练效果；活动量偏低——今日 150 步，仅为月均 7,355 步的 2%。做得好的地方：静息心率平稳、深睡充足。",
  "narrativeSource": "rule"
 }
