@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-02T14:30:38",
+ "generatedAt": "2027-01-02T17:00:40",
  "asOf": "2027-01-02",
  "today": {
   "date": "2027-01-02",
   "rhr": 50,
   "rhr7": 50.1,
   "rhr30": 49.1,
-  "steps": 4303,
-  "steps7": 8708.0,
-  "steps30": 7494.0,
+  "steps": 13873,
+  "steps7": 10075.0,
+  "steps30": 7813.0,
   "sleepH": 5.49,
   "sleepScore": 70,
   "deepH": 2.3,
@@ -50,7 +50,7 @@
    "sleepAvg": 6.5,
    "scoreAvg": 74.1,
    "rhrAvg": 50.1,
-   "stepsAvg": 8708.0,
+   "stepsAvg": 10075.0,
    "activeDays": 7
   },
   "prev": {
@@ -63,10 +63,21 @@
   "delta": {
    "sleepAvg": 0.11,
    "rhrAvg": 1.0,
-   "stepsAvg": 2422.0,
+   "stepsAvg": 3789.0,
    "scoreAvg": 7.1
   },
   "workouts": [
+   {
+    "id": "678008769",
+    "date": "2027-01-02",
+    "sportCn": "徒步",
+    "name": "衢州市 徒步",
+    "distKm": 6.57,
+    "durMin": 129.0,
+    "cal": 702.0,
+    "avgHR": 119.0,
+    "load": 99.3
+   },
    {
     "id": "677641541",
     "date": "2027-01-01",
@@ -90,10 +101,10 @@
     "load": 44.2
    }
   ],
-  "workoutCount": 2,
-  "totalKm": 14.54,
-  "totalMin": 408.0,
-  "totalCal": 1732.0
+  "workoutCount": 3,
+  "totalKm": 21.11,
+  "totalMin": 537.0,
+  "totalCal": 2434.0
  },
  "series": [
   {
@@ -192,10 +203,10 @@
    "sleepH": 5.49,
    "sleepScore": 70,
    "rhr": 50,
-   "steps": 4303
+   "steps": 13873
   }
  ],
- "restDays": 1,
+ "restDays": 0,
  "findings": [
   {
    "level": "good",
@@ -213,30 +224,30 @@
    "text": "深睡占比 41.9%，身体修复质量好。"
   },
   {
-   "level": "warn",
-   "title": "活动量偏低",
-   "text": "今日 4,303 步，仅为月均 7,494 步的 57%。"
+   "level": "good",
+   "title": "活动量充足",
+   "text": "今日 13,873 步，明显高于月均。"
   },
   {
-   "level": "info",
-   "title": "已休息 1 天",
-   "text": "间隔合理，恢复中。"
+   "level": "good",
+   "title": "今天有运动",
+   "text": "今天已完成训练，注意做好拉伸与补水。"
   },
   {
-   "level": "warn",
-   "title": "训练量偏少",
-   "text": "负荷比 0.47，低于 0.8——近一个月练得太少，已积累的有氧基础正在流失。每周加 1–2 次低强度有氧即可回升。"
+   "level": "good",
+   "title": "负荷处最佳区间",
+   "text": "负荷比 0.93，落在 0.8–1.3 之间，是既能进步又不易受伤的节奏。"
   },
   {
-   "level": "warn",
-   "title": "训练准备度 62 分 · 状态一般",
+   "level": "bad",
+   "title": "训练准备度 32 分 · 状态偏低",
    "text": "腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇。"
   }
  ],
  "training": {
   "coverage": {
-   "total": 583,
-   "withTe": 583
+   "total": 584,
+   "withTe": 584
   },
   "avg": 2.23,
   "dist": [
@@ -266,7 +277,7 @@
     "color": "#51cf66",
     "lo": 3.0,
     "hi": 4.0,
-    "count": 124
+    "count": 125
    },
    {
     "label": "显著提升",
@@ -341,15 +352,15 @@
    },
    {
     "key": "2027-01",
-    "n": 1,
-    "avg": 2.2
+    "n": 2,
+    "avg": 2.65
    }
   ],
   "bySport": [
    {
     "sport": "徒步",
-    "n": 29,
-    "avg": 2.34
+    "n": 30,
+    "avg": 2.36
    },
    {
     "sport": "骑行",
@@ -373,9 +384,9 @@
    }
   ],
   "window28": {
-   "count": 5,
-   "aerobic": 11.5,
-   "anaerobic": 5.4
+   "count": 6,
+   "aerobic": 14.6,
+   "anaerobic": 7.5
   }
  },
  "load": {
@@ -383,13 +394,13 @@
    "2026-10-05",
    "2027-01-02"
   ],
-  "acute": 11.1,
-  "chronic": 23.7,
-  "ratio": 0.47,
-  "load7": 77.8,
-  "load28": 663.4,
-  "label": "负荷偏低，体能可能在流失",
-  "level": "warn",
+  "acute": 25.3,
+  "chronic": 27.2,
+  "ratio": 0.93,
+  "load7": 177.1,
+  "load28": 762.7,
+  "label": "最佳区间",
+  "level": "good",
   "sweet": [
    0.8,
    1.3
@@ -1020,15 +1031,15 @@
    },
    {
     "date": "2027-01-02",
-    "load": 0,
-    "acute": 11.1,
-    "chronic": 23.7,
-    "ratio": 0.47
+    "load": 99.3,
+    "acute": 25.3,
+    "chronic": 27.2,
+    "ratio": 0.93
    }
   ]
  },
  "readiness": {
-  "score": 70,
+  "score": 74,
   "level": "good",
   "label": "状态良好",
   "comps": [
@@ -1074,16 +1085,16 @@
     "score": 55.0,
     "weight": 0.05,
     "value": "47",
-    "hint": "昨夜回充 47，白天消耗 42",
+    "hint": "昨夜回充 47，白天消耗 60",
     "effective": 5.0
    },
    {
     "key": "load",
     "label": "负荷平衡",
-    "score": 72.0,
+    "score": 100.0,
     "weight": 0.15,
-    "value": "ACWR 0.47",
-    "hint": "负荷偏低，体能可能在流失",
+    "value": "ACWR 0.93",
+    "hint": "最佳区间",
     "effective": 14.0
    }
   ],
@@ -1742,13 +1753,13 @@
     "hrvStatus": "LOW",
     "hrvLow": 60,
     "hrvUpper": 72,
-    "readinessScore": 62,
-    "readinessLevel": "MODERATE",
-    "readinessFeedback": "LISTEN_TO_YOUR_BODY",
-    "acuteLoad": 61,
+    "readinessScore": 32,
+    "readinessLevel": "LOW",
+    "readinessFeedback": "TAKE_IT_EASY",
+    "acuteLoad": 187,
     "bbCharged": 47,
-    "bbDrained": 42,
-    "bbMin": 45,
+    "bbDrained": 60,
+    "bbMin": 32,
     "bbMax": 92,
     "respSleep": 16.0,
     "spo2SleepAvg": null,
@@ -1761,8 +1772,8 @@
   "latest": {
    "vo2max": 53.0,
    "vo2maxDate": "2026-12-12",
-   "loadAerobicLow": 79.8,
-   "loadAnaerobic": 135.6,
+   "loadAerobicLow": 152.8,
+   "loadAnaerobic": 161.8,
    "loadTargetLow": 208,
    "loadTargetHigh": 471,
    "loadFeedback": "AEROBIC_LOW_SHORTAGE",
@@ -1771,21 +1782,21 @@
    "realAge": 33,
    "fitnessAgeAchievable": 27.0,
    "bmiValue": 19.5,
-   "enduranceScore": 5785,
-   "enduranceClass": 2,
+   "enduranceScore": 5829,
+   "enduranceClass": 3,
    "enduranceNext": 5800,
-   "hillScore": 39,
+   "hillScore": 40,
    "hillClass": 2,
    "race": {
     "date": "2027-01-02",
-    "5k": 1394,
-    "10k": 2994,
-    "half": 6865,
-    "full": 15551
+    "5k": 1374,
+    "10k": 2953,
+    "half": 6786,
+    "full": 15403
    }
   }
  },
- "narrative": "昨晚睡了 5.49 小时、睡眠评分 70 分、其中深睡 2.3 小时、静息心率 50 bpm、走了 4,303 步。近 7 天共 2 次训练，累计 14.54 公里 / 408 分钟，最近一次是 2027-01-01 的徒步（6.28 公里）。需要留意的是：睡眠不足——昨晚只睡了 5.49 小时，低于近 30 天均值 6.5 小时。长期低于 6.5 小时会明显推高静息心率、降低训练效果；活动量偏低——今日 4,303 步，仅为月均 7,494 步的 57%。做得好的地方：静息心率平稳、深睡充足。",
+ "narrative": "昨晚睡了 5.49 小时、睡眠评分 70 分、其中深睡 2.3 小时、静息心率 50 bpm、走了 13,873 步。近 7 天共 3 次训练，累计 21.11 公里 / 537 分钟，最近一次是 2027-01-02 的徒步（6.57 公里）。需要留意的是：训练准备度 32 分 · 状态偏低——腕表综合睡眠、HRV、压力与近期负荷给出的判断，可直接决定今天该练还是该歇；睡眠不足——昨晚只睡了 5.49 小时，低于近 30 天均值 6.5 小时。长期低于 6.5 小时会明显推高静息心率、降低训练效果。做得好的地方：静息心率平稳、深睡充足、活动量充足。",
  "narrativeSource": "rule",
  "aiNarrative": "方盛，昨天两条重开判据一条没兑还倒退：HRV补录不是回61，而是从57砸到51、Garmin继续挂LOW；静息心率48弹回50，49以下只守一天。两条全破，照旧快走、不碰Zone2。睡眠里有个反常信号：夜醒守住5分钟、深睡冲到2.3小时占41.9%，近两周最厚，可总时长只有5.49小时、REM反从1.22滑到1.0——深睡撑住，时长和REM连着两天往下掉，评分卡70。HRV新低、电量只回充47，跟时长和REM同向走弱，唯独跟深睡背离，说明不是恢复塌了，是睡眠量不够、自主神经账没清。负荷端终于不再连躺：元旦一场6.28公里徒步把load7从44.2抬到77.8、ACWR从0.19爬到0.47，脱离地板，但方式还是隔五天顶格冲一次，TE仅2.2「保持体能」档，有氧11.5对下限208；周账步数8115(+1829)、评分74.1(+7.1)全靠两场徒步撑，周内日常依旧空。温湿度计断更第二十七天，昨晚卧室全缺、五项相关p值全>0.16不谈归因；末次有效夜书房21.7°C达标、湿度83%超标。",
  "aiAdvice": "今天不碰Zone2：30分钟快走、心率100–110 bpm、负荷≤10，把今早150步拉到4000+，出门走满15分钟也算破冰。\n本周别再隔五天顶格徒步：排2次低强度有氧（快走或骑行40分钟、115–125 bpm、单次负荷25–35），把load7从77.8续上去、ACWR从0.47推向0.8–1.3，有氧11.5往208下限靠。\n明早核两条判据：HRV从51回到61以上、静息心率50压回49以下，连稳两天才固定每周2–3次低强度有氧；任一条破继续快走。\n今晚21:30上床、睡前90分钟断屏，把5.49小时补到7.5小时、REM从1.0拉回1.5h+，深睡占比别再冲40%以上、守夜醒5分钟；午间户外晒20分钟把电量47拉回60+。\n温湿度计断更第二十七天（停在12-05 21:26）：今天换电池重连LYWSD03MMC恢复10分钟采样补二十七夜；末次有效夜书房21.7°C达标但湿度83%超标（0%落在40–60%带），睡前空调压20–22°C+除湿机排水守55–60%RH。",
